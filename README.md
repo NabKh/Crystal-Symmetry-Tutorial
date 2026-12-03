@@ -25,8 +25,8 @@ This repository contains all code examples, Jupyter notebooks, crystal structure
 
 ```bash
 # Clone the repository
-git clone https://github.com/nabil-khossossi/crystal-symmetry-tutorial.git
-cd crystal-symmetry-tutorial
+git clone https://github.com/NabKh/Crystal-Symmetry-Tutorial.git
+cd Crystal-Symmetry-Tutorial
 
 # Create a virtual environment (recommended)
 python -m venv venv
